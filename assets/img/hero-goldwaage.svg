@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="180" y1="40" x2="700" y2="320">
+      <stop offset="0" stop-color="#d9c07f"/>
+      <stop offset=".45" stop-color="#a8843e"/>
+      <stop offset=".7" stop-color="#e6d3a0"/>
+      <stop offset="1" stop-color="#9a7735"/>
+    </linearGradient>
+    <linearGradient id="fadeL" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="360" y2="0">
+      <stop offset="0" stop-color="#b89552" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b89552" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="fadeR" gradientUnits="userSpaceOnUse" x1="820" y1="0" x2="520" y2="0">
+      <stop offset="0" stop-color="#b89552" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b89552" stop-opacity=".7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".5">
+      <stop offset="0" stop-color="#f3e7c6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f3e7c6" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="spark" viewBox="-10 -10 20 20">
+      <path d="M0-10C1 -2 2-1 10 0 2 1 1 2 0 10-1 2-2 1-10 0-2-1-1-2 0-10z" fill="#c9a95f"/>
+    </symbol>
+  </defs>
+
+  <!-- Hintergrund: sanftes Leuchten + feine Kreise -->
+  <ellipse cx="440" cy="190" rx="300" ry="150" fill="url(#glow)"/>
+  <g stroke="#c9ad6a" stroke-width="1.3" opacity=".35">
+    <circle cx="440" cy="190" r="128"/>
+    <circle cx="440" cy="190" r="152" stroke-dasharray="1 7"/>
+  </g>
+
+  <!-- Horizont-Linien -->
+  <path d="M60 314H360" stroke="url(#fadeL)" stroke-width="1.7"/>
+  <path d="M520 314H820" stroke="url(#fadeR)" stroke-width="1.7"/>
+  <path d="M150 322H360" stroke="url(#fadeL)" stroke-width="1" opacity=".6"/>
+  <path d="M520 322H730" stroke="url(#fadeR)" stroke-width="1" opacity=".6"/>
+
+  <g stroke="url(#g)" stroke-width="2.6">
+    <!-- Fuß und Säule -->
+    <path d="M392 314h96M404 314c4-10 14-14 36-14s32 4 36 14"/>
+    <path d="M436 300V112M444 300V112"/>
+    <path d="M430 286h20M430 160h20"/>
+    <circle cx="440" cy="66" r="6"/>
+    <path d="M440 72v12M432 84h16l-4 8h-8z"/>
+
+    <!-- Waagebalken -->
+    <path d="M248 98C320 92 380 92 440 92s120 0 192 6"/>
+    <path d="M252 104C322 99 380 99 440 99s118 0 188 5"/>
+    <circle cx="440" cy="96" r="9"/>
+    <circle cx="440" cy="96" r="3"/>
+    <circle cx="250" cy="101" r="4"/>
+    <circle cx="630" cy="101" r="4"/>
+
+    <!-- Zeiger + Skala -->
+    <path d="M440 105v44"/>
+    <path d="M418 156a26 26 0 0 0 44 0" stroke-width="1.7"/>
+    <path d="M422 152l-2 4M440 158v4M458 152l2 4" stroke-width="1.7"/>
+
+    <!-- Aufhängung links -->
+    <path d="M250 105L196 214M250 105L304 214" stroke-width="1.7"/>
+    <path d="M186 214h128"/>
+    <path d="M186 214c14 30 42 40 64 40s50-10 64-40"/>
+
+    <!-- Aufhängung rechts -->
+    <path d="M630 105L576 214M630 105L684 214" stroke-width="1.7"/>
+    <path d="M566 214h128"/>
+    <path d="M566 214c14 30 42 40 64 40s50-10 64-40"/>
+  </g>
+
+  <!-- Linke Schale: Ring mit Stein + Kette -->
+  <g stroke="url(#g)" stroke-width="2.3">
+    <ellipse cx="226" cy="200" rx="22" ry="9"/>
+    <ellipse cx="226" cy="200" rx="15" ry="5.5"/>
+    <path d="M218 190l8-10 8 10-8 4z"/>
+    <path d="M218 190h16M226 180v14" stroke-width="1.3"/>
+    <g stroke-width="1.8">
+      <ellipse cx="258" cy="208" rx="6" ry="3.5"/>
+      <ellipse cx="268" cy="206" rx="6" ry="3.5" transform="rotate(-20 268 206)"/>
+      <ellipse cx="278" cy="202" rx="6" ry="3.5"/>
+      <ellipse cx="288" cy="205" rx="6" ry="3.5" transform="rotate(25 288 205)"/>
+      <ellipse cx="296" cy="210" rx="6" ry="3.5"/>
+    </g>
+  </g>
+
+  <!-- Rechte Schale: Münzstapel + Barren -->
+  <g stroke="url(#g)" stroke-width="2.3">
+    <path d="M590 210v-6M630 210v-6"/>
+    <ellipse cx="610" cy="210" rx="20" ry="5.5"/>
+    <path d="M590 204a20 5.5 0 0 0 40 0"/>
+    <path d="M590 198v6M630 198v6"/>
+    <ellipse cx="610" cy="198" rx="20" ry="5.5"/>
+    <ellipse cx="610" cy="198" rx="13" ry="3" stroke-width="1.3"/>
+    <path d="M640 211l6-18h30l6 18z"/>
+    <path d="M646 193l4-6h22l4 6M650 187l-4 6M672 187l4 6" stroke-width="1.7"/>
+    <path d="M654 203h14" stroke-width="1.3"/>
+  </g>
+
+  <!-- Funkeln -->
+  <use href="#spark" x="206" y="160" width="14" height="14"/>
+  <use href="#spark" x="296" y="176" width="9" height="9" opacity=".7"/>
+  <use href="#spark" x="664" y="164" width="12" height="12"/>
+  <use href="#spark" x="580" y="178" width="8" height="8" opacity=".7"/>
+  <use href="#spark" x="470" y="48" width="10" height="10" opacity=".6"/>
+  <use href="#spark" x="398" y="58" width="7" height="7" opacity=".5"/>
+  <use href="#spark" x="120" y="282" width="8" height="8" opacity=".45"/>
+  <use href="#spark" x="752" y="276" width="10" height="10" opacity=".45"/>
+</svg>
