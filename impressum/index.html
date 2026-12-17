@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impressum – Goldankauf Bingen</title>
-<meta name="description" content="Impressum von Goldankauf Bingen – Juwelier Fein, Basilikastraße 30, 55411 Bingen am Rhein.">
+<meta name="description" content="Impressum von Goldankauf Bingen – Goldankauf Fein, Basilikastraße 30, 55411 Bingen am Rhein.">
 <link rel="canonical" href="https://goldankauf-bingen.de/impressum/">
 <link rel="icon" href="/assets/img/logo-jf.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Jost-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,7 +16,7 @@
   <div class="wrap">
     <a class="brand" href="/">
       <img src="/assets/img/logo-jf.svg" alt="" width="30" height="41">
-      <span><b>Goldankauf Bingen</b><small>Juwelier Fein</small></span>
+      <span><b>Goldankauf Fein</b><small>Bingen am Rhein</small></span>
     </a>
     <nav class="main" aria-label="Hauptmenü">
       <a href="/#ankauf">Was wir ankaufen</a>
@@ -48,7 +48,7 @@
     <div class="cols">
       <div class="f-brand">
         <img src="/assets/img/logo-jf.svg" alt="" width="56" height="76">
-        <b>Juwelier Fein</b>
+        <b>Goldankauf Fein</b>
         <small>Gold- &amp; Silberankauf Bingen</small>
         <div class="rating">
           <div><span class="stars" aria-hidden="true">★★★★★</span><small>5,0 Sterne bei Google · 93 Bewertungen</small></div>
@@ -62,7 +62,7 @@
           <li><a href="/#ablauf">So funktioniert es</a></li>
           <li><a href="/#faq">Häufige Fragen</a></li>
           <li><a href="/#kontakt">Kontakt</a></li>
-          <li><a href="https://juwelier-fein.de/">Juwelier Fein</a></li>
+          <li><a href="https://juwelier-fein.de/">juwelier-fein.de</a></li>
         </ul>
       </div>
       <div>
@@ -82,10 +82,26 @@
       </div>
     </div>
     <div class="bottom">
-      <span>© 2026 Juwelier Fein · <a href="/datenschutz/">Datenschutz</a> · <a href="/impressum/">Impressum</a></span>
+      <span>© 2026 Goldankauf Fein · <a href="/datenschutz/">Datenschutz</a> · <a href="/impressum/">Impressum</a></span>
       <span>Goldankauf in Bingen am Rhein</span>
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  var sel=['.split','#ankauf h2','#ankauf .bar','.tile','#ablauf h2','#ablauf .sub','#ablauf .bar','.flow .step','#faq h2','.faq details','.visit-card','footer.site .cols > div','.legal-page > *'];
+  var els=document.querySelectorAll(sel.join(','));
+  els.forEach(function(el){
+    el.classList.add('reveal');
+    var p=el.parentElement,sib=Array.prototype.filter.call(p.children,function(c){return c.matches(sel.join(','))});
+    var i=sib.indexOf(el);
+    if(el.matches('.tile,.flow .step,footer.site .cols > div,.faq details'))el.style.setProperty('--d',(i%4)*0.12+'s');
+  });
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.12});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>
