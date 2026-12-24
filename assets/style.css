@@ -73,6 +73,14 @@ section.grey{background:var(--bg)}
 .split img{width:100%;aspect-ratio:1/.9;object-fit:cover;border-radius:var(--r)}
 .split .btn{margin-top:12px}
 
+.sign{margin-top:36px;padding-top:28px;border-top:1px solid #dcd9d1}
+.sign p{margin:0 0 10px}
+.split .sign img{width:170px;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.sign small{display:block;margin-top:8px;color:var(--grey);font-size:.95rem}
+.js .split .txt.reveal .sign img{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s ease-in-out .6s}
+.js .split .txt.reveal.in .sign img{clip-path:inset(0)}
+@media (prefers-reduced-motion:reduce){.js .split .txt.reveal .sign img{clip-path:none;transition:none}}
+
 /* Bewertungen */
 .g-summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
 .g-summary img{width:118px}
