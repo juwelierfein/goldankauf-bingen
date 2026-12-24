@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://goldankauf-bingen.de/">
 <link rel="icon" href="/assets/img/logo-jf.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/Jost-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=9">
+<link rel="stylesheet" href="/assets/style.css?v=10">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Goldankauf Bingen – Goldankauf Fein">
@@ -59,7 +59,9 @@
       <img src="/assets/img/logo-jf.svg" alt="" width="30" height="41">
       <span><b>Goldankauf Fein</b><small>Bingen am Rhein</small></span>
     </a>
-    <nav class="main" aria-label="Hauptmenü">
+    <a class="tel-m" href="tel:+4967213087840">06721 3087840</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span></button>
+    <nav class="main" id="menu" aria-label="Hauptmenü">
       <a href="/#ankauf">Was wir ankaufen</a>
       <a href="/#ablauf">So funktioniert es</a>
       <a href="/#faq">Häufige Fragen</a>
@@ -72,9 +74,13 @@
 <main>
 
 <section class="hero">
-  <img class="hero-bg" src="/assets/img/hero-geschaeft-bingen.webp" alt="Verkaufsraum von Goldankauf Fein in der Basilikastraße 30 in Bingen" width="1400" height="1000" fetchpriority="high">
+  <picture>
+    <source media="(max-width:620px)" srcset="/assets/img/hero-geschaeft-bingen-mobil.webp" width="900" height="1200">
+    <img class="hero-bg" src="/assets/img/hero-geschaeft-bingen.webp" alt="Verkaufsraum von Goldankauf Fein in der Basilikastraße 30 in Bingen" width="1400" height="1000" fetchpriority="high">
+  </picture>
   <div class="wrap">
     <div class="text">
+      <div class="logo-card"><b>Goldankauf</b><img src="/assets/img/unterschrift-fein.svg" alt="Fein" width="1428" height="844"><small>Bingen am Rhein</small></div>
       <h1>Goldankauf in Bingen</h1>
       <p class="lead">Wir kaufen Gold und Silber zum Tageskurs, prüfen vor Ihren Augen und zahlen sofort aus.</p>
       <div class="actions">
@@ -82,6 +88,7 @@
         <a class="btn btn--light" href="#ankauf">Was wir ankaufen</a>
       </div>
       <p class="g-rating"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 bei Google aus 93 Bewertungen</p>
+      <div class="g-card"><img src="/assets/img/google.svg" alt="Google" width="272" height="92"><span>5,0 <span class="stars" aria-hidden="true">★★★★★</span></span><small>93 Bewertungen</small></div>
     </div>
     <img class="seal" src="/assets/img/goldexperte-2027-juwelier-fein-bingen-klein.webp" alt="Auszeichnung Goldexperte 2027 für Goldankauf Fein in Bingen" width="240" height="334">
   </div>
@@ -228,6 +235,11 @@
   </div>
 </footer>
 
+<div class="callbar">
+  <a href="tel:+4967213087840"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Goldankauf+%26+Juwelier+Fein+Basilikastra%C3%9Fe+30+55411+Bingen+am+Rhein" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Route</a>
+</div>
+
 <script>
 document.getElementById('map-load').addEventListener('click',function(){
   var m=document.getElementById('map');
@@ -250,5 +262,6 @@ document.getElementById('map-load').addEventListener('click',function(){
   els.forEach(function(el){io.observe(el)});
 })();
 </script>
+<script src="/assets/nav.js?v=1" defer></script>
 </body>
 </html>
