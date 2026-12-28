@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goldkurs aktuell in Euro pro Gramm – Goldankauf Bingen</title>
+<meta name="description" content="Aktueller Goldkurs in Euro pro Gramm und Unze, mit Verlauf und Werten für 333er, 585er und 750er Gold. Goldankauf Fein in Bingen am Rhein.">
+<link rel="canonical" href="https://goldankauf-bingen.de/goldkurs/">
+<link rel="icon" href="/assets/img/logo-jf.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/Jost-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=11">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Aktueller Goldkurs – Goldankauf Fein in Bingen">
+<meta property="og:description" content="Goldkurs in Euro pro Gramm und Unze, mit Verlauf und Werten nach Feingehalt.">
+<meta property="og:url" content="https://goldankauf-bingen.de/goldkurs/">
+<meta property="og:image" content="https://goldankauf-bingen.de/assets/img/goldkurs-goldbarren.webp">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/assets/img/logo-jf.svg" alt="" width="30" height="41">
+      <span><b>Goldankauf Fein</b><small>Bingen am Rhein</small></span>
+    </a>
+    <a class="tel-m" href="tel:+4967213087840">06721 3087840</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><span></span></button>
+    <nav class="main" id="menu" aria-label="Hauptmenü">
+      <a href="/#ankauf">Was wir ankaufen</a>
+      <a href="/goldkurs/" aria-current="page">Goldkurs</a>
+      <a href="/silberankauf/">Silberankauf</a>
+      <a href="/#ablauf">So funktioniert es</a>
+      <a href="/#faq">Häufige Fragen</a>
+      <a href="/#kontakt">Kontakt</a>
+      <a class="tel" href="tel:+4967213087840">06721 3087840</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="kurs-kopf">
+  <picture>
+    <source media="(max-width:620px)" srcset="/assets/img/goldkurs-goldbarren-mobil.webp" width="800" height="1000">
+    <img class="kopf-bild" src="/assets/img/goldkurs-goldbarren.webp" alt="Goldbarren und Goldmünzen" width="1600" height="1066" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <div>
+      <h1>Aktueller Goldkurs</h1>
+      <p class="lead">So viel ist Feingold gerade wert. Der Kurs auf dieser Seite wird laufend aktualisiert.</p>
+    </div>
+    <div class="kurs-karte">
+      <dl>
+        <div><dt>1 Gramm Gold</dt><dd data-metall="gold">–</dd></div>
+        <div><dt>1 Unze Gold (31,1 g)</dt><dd data-metall="gold" data-einheit="unze">–</dd></div>
+      </dl>
+      <p id="stand">Kurs wird geladen …</p>
+      <p id="kurs-fehler" hidden>Der Kurs lässt sich gerade nicht laden. Rufen Sie uns an: <a href="tel:+4967213087840">06721 3087840</a></p>
+      <noscript><p>Für die Kursanzeige wird JavaScript benötigt.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="verlauf" hidden>
+  <div class="wrap">
+    <div class="head"><h2>So hat sich der Goldkurs entwickelt</h2><p id="chart-satz"></p></div>
+    <div class="zeitraum" id="zeitraum" role="group" aria-label="Zeitraum">
+      <button type="button" data-tage="30" aria-pressed="false">1 Monat</button>
+      <button type="button" data-tage="365" aria-pressed="true">1 Jahr</button>
+      <button type="button" data-tage="1825" aria-pressed="false">5 Jahre</button>
+    </div>
+    <div class="chart" id="chart"></div>
+    <p class="quelle">Feingold in Euro pro Gramm. Angaben ohne Gewähr.</p>
+  </div>
+</section>
+
+<section class="block grey">
+  <div class="wrap kurs-tabellen">
+    <div>
+      <h2>Goldwert nach Feingehalt</h2>
+      <table>
+        <thead><tr><th scope="col">Stempel im Schmuck</th><th scope="col">Goldwert je Gramm</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">333er Gold (8 Karat)</th><td data-fein="333">–</td></tr>
+          <tr><th scope="row">585er Gold (14 Karat)</th><td data-fein="585">–</td></tr>
+          <tr><th scope="row">750er Gold (18 Karat)</th><td data-fein="750">–</td></tr>
+          <tr><th scope="row">900er Gold (21,6 Karat)</th><td data-fein="900">–</td></tr>
+          <tr><th scope="row">999er Gold (24 Karat)</th><td data-fein="999">–</td></tr>
+        </tbody>
+      </table>
+      <p class="hinweis">Das ist der reine Goldwert nach Börsenkurs, nicht unser Ankaufspreis. Ihr Angebot bekommen Sie nach der Prüfung bei uns im Geschäft.</p>
+    </div>
+    <div>
+      <h2>Silber, Platin, Palladium</h2>
+      <table>
+        <thead><tr><th scope="col">Metall</th><th scope="col">1 Gramm</th><th scope="col">1 Unze</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Silber</th><td data-metall="silber">–</td><td data-metall="silber" data-einheit="unze">–</td></tr>
+          <tr><th scope="row">Platin</th><td data-metall="platin">–</td><td data-metall="platin" data-einheit="unze">–</td></tr>
+          <tr><th scope="row">Palladium</th><td data-metall="palladium">–</td><td data-metall="palladium" data-einheit="unze">–</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="glanz" aria-hidden="true">
+  <img src="/assets/img/gold-glanz-1.webp" alt="" width="760" height="420" loading="lazy">
+  <img src="/assets/img/gold-glanz-2.webp" alt="" width="760" height="420" loading="lazy">
+  <img src="/assets/img/gold-glanz-3.webp" alt="" width="760" height="420" loading="lazy">
+</div>
+
+<section class="block" id="kurven" hidden>
+  <div class="wrap">
+    <div class="head"><h2>Gold, Silber und Platin im Vergleich</h2><p>Alle Kurse in Euro pro Gramm.</p></div>
+    <div class="kurven-gruppe" data-reihe="24h" hidden>
+      <h3>Letzte 24 Stunden</h3>
+      <div class="kurven">
+        <figure class="kurve" data-kurve="gold"><figcaption>Gold <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="silber"><figcaption>Silber <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="platin"><figcaption>Platin <span class="plus"></span></figcaption><div class="chart"></div></figure>
+      </div>
+    </div>
+    <div class="kurven-gruppe" data-reihe="30" hidden>
+      <h3>1 Monat</h3>
+      <div class="kurven">
+        <figure class="kurve" data-kurve="gold"><figcaption>Gold <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="silber"><figcaption>Silber <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="platin"><figcaption>Platin <span class="plus"></span></figcaption><div class="chart"></div></figure>
+      </div>
+    </div>
+    <div class="kurven-gruppe" data-reihe="365" hidden>
+      <h3>1 Jahr</h3>
+      <div class="kurven">
+        <figure class="kurve" data-kurve="gold"><figcaption>Gold <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="silber"><figcaption>Silber <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="platin"><figcaption>Platin <span class="plus"></span></figcaption><div class="chart"></div></figure>
+      </div>
+    </div>
+    <div class="kurven-gruppe" data-reihe="seit" hidden>
+      <h3>Seit Einführung des Euro 1999</h3>
+      <div class="kurven">
+        <figure class="kurve" data-kurve="gold"><figcaption>Gold <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="silber"><figcaption>Silber <span class="plus"></span></figcaption><div class="chart"></div></figure>
+        <figure class="kurve" data-kurve="platin"><figcaption>Platin <span class="plus"></span></figcaption><div class="chart"></div></figure>
+      </div>
+    </div>
+    <div class="kurven-gruppe" id="verhaeltnis" hidden>
+      <h3>Gold-Silber-Verhältnis, 5 Jahre</h3>
+      <p>So viele Gramm Silber sind so viel wert wie ein Gramm Gold.</p>
+      <div class="chart"></div>
+    </div>
+    <p class="quelle">Quellen: gold-api.com (aktuelle Kurse), Narodowy Bank Polski (Goldkurs pro Tag), <a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener">World Bank Commodity Price Data</a> (Monatswerte, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">CC BY 4.0</a>), EZB (Eurokurs, eigene Umrechnung). Angaben ohne Gewähr.</p>
+  </div>
+</section>
+
+<section class="block grey">
+  <div class="wrap split">
+    <img src="/assets/img/goldbarren-goldmuenzen.webp" alt="Goldbarren mit Krügerrand und Wiener Philharmoniker" width="1000" height="900" loading="lazy">
+    <div class="txt">
+      <h2>Was ist Ihr Gold wert?</h2>
+      <p>Entscheidend sind Gewicht, Feingehalt und der Kurs am Tag des Ankaufs. Der Feingehalt steht meist als kleiner Stempel im Schmuck, zum Beispiel 585. Fehlt der Stempel, prüfen wir das Stück vor Ihren Augen.</p>
+      <p>Sie bekommen ein unverbindliches Angebot und entscheiden in Ruhe.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+4967213087840">06721 3087840 anrufen</a>
+        <a class="btn btn--light" href="/#kontakt">So finden Sie uns</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div class="f-brand">
+        <img src="/assets/img/logo-jf.svg" alt="" width="56" height="76">
+        <b>Goldankauf Fein</b>
+        <small>Gold- &amp; Silberankauf Bingen</small>
+        <div class="rating">
+          <div><span class="stars" aria-hidden="true">★★★★★</span><small>5,0 Sterne bei Google · 93 Bewertungen</small></div>
+        </div>
+      </div>
+      <div>
+        <h4>Schnell-Links</h4>
+        <ul>
+          <li><a href="/">Startseite</a></li>
+          <li><a href="/#ankauf">Was wir ankaufen</a></li>
+          <li><a href="/goldkurs/">Goldkurs</a></li>
+          <li><a href="/silberankauf/">Silberankauf</a></li>
+          <li><a href="/#ablauf">So funktioniert es</a></li>
+          <li><a href="/#faq">Häufige Fragen</a></li>
+          <li><a href="/#kontakt">Kontakt</a></li>
+          <li><a href="https://juwelier-fein.de/">juwelier-fein.de</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Wir kaufen an</h4>
+        <ul class="two">
+          <li><a href="/#ankauf">Goldschmuck</a></li>
+          <li><a href="/#ankauf">Altgold / Bruchgold</a></li>
+          <li><a href="/#ankauf">Zahngold</a></li>
+          <li><a href="/#ankauf">Goldmünzen</a></li>
+          <li><a href="/#ankauf">Goldbarren</a></li>
+          <li><a href="/silberankauf/">Silberschmuck</a></li>
+          <li><a href="/silberankauf/">Silbermünzen</a></li>
+          <li><a href="/silberankauf/">Silberbesteck</a></li>
+          <li><a href="/#ankauf">Platin &amp; Palladium</a></li>
+          <li><a href="/#ankauf">Erbschaften</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Goldankauf Fein · <a href="/datenschutz/">Datenschutz</a> · <a href="/impressum/">Impressum</a></span>
+      <span>Goldankauf in Bingen am Rhein</span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+4967213087840"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Anrufen</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Goldankauf+%26+Juwelier+Fein+Basilikastra%C3%9Fe+30+55411+Bingen+am+Rhein" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Route</a>
+</div>
+
+<script src="/assets/goldkurs.js?v=1" defer></script>
+<script src="/assets/nav.js?v=1" defer></script>
+</body>
+</html>

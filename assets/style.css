@@ -236,3 +236,98 @@ footer.site .bottom a{text-decoration:none;color:var(--gold)}
   .steps li:nth-child(3){--s:.9s}
   .steps li:nth-child(4){--s:1.05s}
 }
+
+/* Goldkurs */
+nav.main a[aria-current]{color:#7d6028;font-weight:500}
+.kurs-kopf{position:relative;isolation:isolate;overflow:hidden;background:#0d0b08;color:#fff;padding:88px 0}
+.kopf-bild{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.kurs-kopf::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,11,8,.88) 0%,rgba(13,11,8,.66) 45%,rgba(13,11,8,.15) 100%)}
+.glanz{display:grid;grid-template-columns:repeat(3,1fr)}
+.glanz img{width:100%;height:clamp(110px,17vw,240px);object-fit:cover}
+.kurs-kopf .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.kurs-kopf h1{font-size:clamp(2.4rem,5vw,4rem);font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0 0 20px;text-wrap:balance}
+.kurs-kopf .lead{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.5;max-width:27em;margin:0}
+.kurs-karte{background:var(--white);color:var(--ink);border-radius:var(--r);padding:36px 40px}
+.kurs-karte dl{margin:0}
+.kurs-karte dl>div+div{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.kurs-karte dt{color:var(--grey);line-height:1.4}
+.kurs-karte dd{margin:0;font-size:1.7rem;font-weight:500;line-height:1.3}
+.kurs-karte dl>div:first-child dd{font-size:clamp(2.8rem,6vw,4.2rem);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.kurs-karte p{margin:20px 0 0;font-size:1rem;color:var(--grey)}
+.kurs-karte #kurs-fehler{color:var(--ink)}
+.zeitraum{display:flex;gap:8px;margin-bottom:20px}
+.zeitraum button{font:inherit;font-size:1.02rem;padding:8px 18px;min-height:44px;border:1px solid var(--line);border-radius:var(--r);background:var(--white);color:var(--ink);cursor:pointer}
+.zeitraum button:hover{border-color:var(--gold-dark)}
+.zeitraum button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chart{position:relative;min-height:260px}
+.chart svg{display:block;touch-action:pan-y}
+.chart text{font-size:14px;fill:var(--grey)}
+.chart .grid{stroke:var(--line)}
+.chart .linie{fill:none;stroke:var(--gold-dark);stroke-width:2;stroke-linejoin:round}
+.chart .flaeche{fill:var(--amber);opacity:.12}
+.chart .punkt{fill:var(--gold-dark);stroke:#fff;stroke-width:2}
+.chart .zeiger{visibility:hidden;stroke:var(--grey)}
+.chart .zeiger.an{visibility:visible}
+.chart .tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:var(--r);padding:8px 14px;font-size:1rem;line-height:1.4;white-space:nowrap}
+.chart .tip small{display:block;color:#d6d6d6}
+.quelle{margin:20px 0 0;font-size:.95rem;color:var(--grey)}
+.kurs-tabellen{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:start}
+.kurs-tabellen h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:600;letter-spacing:-.01em}
+.kurs-tabellen table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.kurs-tabellen th,.kurs-tabellen td{padding:14px 0;border-bottom:1px solid #dcd9d1;text-align:left;font-weight:400}
+.kurs-tabellen thead th{color:var(--grey);font-size:1rem}
+.kurs-tabellen tbody th{font-weight:500}
+.kurs-tabellen th+th,.kurs-tabellen td{text-align:right;white-space:nowrap;padding-left:16px}
+.kurs-tabellen .hinweis{margin:20px 0 0;color:var(--grey)}
+@media (max-width:980px){
+  .kurs-kopf{padding:48px 0}
+  .kurs-kopf::before{background:rgba(13,11,8,.62)}
+  .kurs-kopf .wrap{grid-template-columns:1fr;gap:32px}
+  .kurs-tabellen{grid-template-columns:1fr;gap:56px}
+}
+@media (max-width:620px){
+  .kurs-karte{padding:26px 24px}
+  .zeitraum button{flex:1;padding:8px 6px}
+}
+.split .btn--light{background:var(--white)}
+.split .btn--light:hover{background:#e6e3db}
+.kurven-gruppe+.kurven-gruppe{margin-top:56px}
+.kurven-gruppe h3{font-weight:600;font-size:1.4rem;margin:0 0 18px}
+.kurven{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.kurve{margin:0}
+.kurve figcaption{display:flex;justify-content:space-between;gap:12px;font-weight:500;margin-bottom:8px}
+.kurve .plus{font-weight:400;color:var(--grey)}
+.kurve .chart{min-height:210px}
+#kurven .quelle{margin-top:40px}
+@media (max-width:980px){.kurven{grid-template-columns:minmax(0,1fr)}}
+
+/* Goldfotos auf allen Seiten */
+.kopf-band{height:clamp(110px,15vw,200px);background:#6b4a12 url(img/gold-band-glanz.webp) center/cover}
+footer.site::before{content:"";display:block;height:56px;margin:-72px 0 72px;background:#7a5312 url(img/gold-band-stoff.webp) center/cover}
+.steps{background:linear-gradient(rgba(227,166,60,.84),rgba(227,166,60,.84)),var(--amber) url(img/gold-band-folie.webp) center/cover}
+.kurs-teaser{position:relative;isolation:isolate;overflow:hidden;background:#0d0b08;color:#fff;padding:104px 0}
+.kurs-teaser>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.kurs-teaser::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,11,8,.9) 0%,rgba(13,11,8,.68) 45%,rgba(13,11,8,.1) 100%)}
+.kurs-teaser h2{font-weight:600;letter-spacing:-.01em}
+.kurs-teaser p{font-size:1.2rem;line-height:1.5;max-width:27em;margin:0 0 28px}
+.faq-wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:72px;align-items:start}
+.faq-wrap>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+@media (max-width:980px){
+  .faq-wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+  .faq-wrap>img{aspect-ratio:3/2}
+  .kurs-teaser{padding:72px 0}
+  .kurs-teaser::before{background:rgba(13,11,8,.66)}
+}
+
+/* Silberankauf */
+.steps--silber{background:linear-gradient(rgba(236,237,238,.8),rgba(236,237,238,.8)),#d9dbdd url(img/silber-band.webp) center/cover}
+.tiles--drei{grid-template-columns:repeat(3,1fr)}
+.tiles--drei .tile{padding:36px 28px 32px}
+.tile p{margin:8px 0 0;font-size:1.05rem;line-height:1.5;color:var(--grey)}
+.kurs-tabellen .kurven-gruppe+.kurven-gruppe{margin-top:36px}
+nav.main a{white-space:nowrap}
+@media (min-width:981px) and (max-width:1160px){nav.main{gap:16px}nav.main a{font-size:.95rem}}
+@media (max-width:620px){.tiles--drei{grid-template-columns:1fr}.tiles--drei .tile{padding:0}}
+.kurs-kopf .actions{margin-top:30px}
+.kurs-tabellen #kurven h2{margin-bottom:.8em}
+@media (max-width:620px){.kurs-kopf .actions{align-items:stretch}.kurs-kopf .actions .btn{width:100%}}
